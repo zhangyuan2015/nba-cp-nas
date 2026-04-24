@@ -1,0 +1,15 @@
+services:
+  nba-cp-nas:
+    build: .
+    container_name: nba-cp-nas
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data/downloads:/app/data/downloads
+      - ./secrets:/app/secrets:ro
+      - /home/nas/temp:/home/nas/temp
