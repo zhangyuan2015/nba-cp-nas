@@ -1,0 +1,224 @@
+# 数据目录
+/data/downloads/*
+!data/downloads/.gitkeep
+
+# 依赖目录
+node_modules/
+jspm_packages/
+
+# 构建输出
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+
+# 日志文件
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 环境配置
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+.factorypath
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Go
+*.out
+*.exe
+*.test
+*.prof
+
+# Ruby
+*.gem
+/.config/
+/coverage/
+/coverage/
+/spec/reports/
+/spec/examples.txt
+/.bundle/
+/vendor/bundle
+/vendor/cache
+/vendor/gems
+/vendor/ruby
+
+# PHP
+/vendor/
+composer.phar
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.lerna-debug.log*
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# 备份文件
+*.old
+*.orig
+*.rej
+
+# 缓存目录
+.cache/
+*.cache
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 压缩文件
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# 证书和密钥
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# 备份和临时文件
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# 特定语言生成的文件
+# Go
+go.sum
+
+# Rust
+Cargo.lock
+/target/
+
+# C/C++
+*.o
+*.a
+*.so
+
+# 测试覆盖率报告
+coverage/
+.nyc_output/
+.jest/
+
+# 依赖锁定文件
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 运行时文件
+*.pid
+*.seed
+*.pid.lock
+
+# Storybook
+storybook-static/
+
+# Vercel
+.vercel
+
+# Netlify
+.netlify
+
+# Firebase
+.firebase
+
+# AWS
+.aws/
+
+# GCP
+.gcp/
+
+# Azure
+.azure/
+
+# Docker
+.dockerignore
+
+# Kubernetes
+.kube/
+
+# Terraform
+.terraform
+*.tfstate
+*.tfstate.*
+
+# Ansible
+.ansible/
+
+# Jenkins
+.jenkins/
+
+# Git
+.git/
+.gitignore
+
+# 其他
+*.patch
+*.diff
+.history
